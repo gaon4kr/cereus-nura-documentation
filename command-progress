@@ -1,0 +1,21 @@
+gaon@gaon-securekr:~$ pmbootstrap status
+Channel: edge (pmaports: main)
+Device:  xiaomi-cereus (armv7)
+UI:      console
+systemd: no (openrc selected in pmbootstrap init)
+gaon@gaon-securekr:~$ find ~/.local/var/pmbootstrap/cache_git/pmaports \
+  -iname '*cereus*'
+/home/gaon/.local/var/pmbootstrap/cache_git/pmaports/device/archived/device-xiaomi-cereus
+/home/gaon/.local/var/pmbootstrap/cache_git/pmaports/device/archived/linux-xiaomi-cereus
+/home/gaon/.local/var/pmbootstrap/cache_git/pmaports/device/archived/linux-xiaomi-cereus/config-xiaomi-cereus.armv7
+gaon@gaon-securekr:~$ find ~/.local/var/pmbootstrap/cache_git/pmaports \
+  -path '*device*' -name 'APKBUILD' | grep cereus
+/home/gaon/.local/var/pmbootstrap/cache_git/pmaports/device/archived/device-xiaomi-cereus/APKBUILD
+/home/gaon/.local/var/pmbootstrap/cache_git/pmaports/device/archived/linux-xiaomi-cereus/APKBUILD
+gaon@gaon-securekr:~$ 
+
+
+
+
+
+
